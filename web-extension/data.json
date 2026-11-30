@@ -1,5 +1,5 @@
 {
-    "version": "2026-11-29",
+    "version": "2026-11-30",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -166977,6 +166977,7 @@
         "*://yamidas.yamiboard.com/*",
         "*://yamigama.com/*",
         "*://914trk.com/*",
+        "*://analytics.csasecurityapp.com/*",
         "*://axcii.com/*",
         "*://berrytots.com/*",
         "*://capablepotato.com/*",

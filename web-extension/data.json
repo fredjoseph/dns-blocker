@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-01",
+    "version": "2026-12-02",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -165969,7 +165969,9 @@
         "*://www2.giga-jp.com/*",
         "*://yamidas.yamiboard.com/*",
         "*://yamigama.com/*",
+        "*://agt.p.360.cn/*",
         "*://popunhot1.blogspot.com/*",
+        "*://session-replay.browser-intake-datadoghq.com/*",
         "*://smetrics.washingtonpost.com/*",
         "*://t.co/*",
         "*://media.fastclick.net\t#/*",
@@ -166023,6 +166025,7 @@
         "*://likethislist.biz\t\t\t#/*",
         "*://mylike.co.uk\t\t\t\t#/*",
         "*://new-vid-zone-1.blogspot.com.au/*",
+        "*://orange-dragonfly.staticdomains.app/*",
         "*://planrecanpost1.info/*",
         "*://postecan-canpost.confrm942.link/*",
         "*://postecan-canpost.updt491.link/*",

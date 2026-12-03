@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-02",
+    "version": "2026-12-03",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -165970,10 +165970,13 @@
         "*://yamidas.yamiboard.com/*",
         "*://yamigama.com/*",
         "*://agt.p.360.cn/*",
+        "*://grammarbaby.com/*",
+        "*://otidapi.com/*",
         "*://popunhot1.blogspot.com/*",
         "*://session-replay.browser-intake-datadoghq.com/*",
         "*://smetrics.washingtonpost.com/*",
         "*://t.co/*",
+        "*://unifybots.com/*",
         "*://media.fastclick.net\t#/*",
         "*://cdn.fastclick.net\t#/*",
         "*://activity.serving-sys.com\t#eyeblaster.com/*",

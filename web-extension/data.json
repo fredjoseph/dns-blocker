@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-04",
+    "version": "2026-12-06",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -165979,10 +165979,13 @@
         "*://www2.giga-jp.com/*",
         "*://yamidas.yamiboard.com/*",
         "*://yamigama.com/*",
+        "*://1-1ads.com/*",
         "*://agt.p.360.cn/*",
+        "*://clickedyclick.com/*",
         "*://grammarbaby.com/*",
         "*://otidapi.com/*",
         "*://popunhot1.blogspot.com/*",
+        "*://s.onlinharshmadia.com/*",
         "*://session-replay.browser-intake-datadoghq.com/*",
         "*://smetrics.washingtonpost.com/*",
         "*://synctrack.io/*",
@@ -170925,7 +170928,6 @@
         "*://clickcompare.co.uk/*",
         "*://clickdimensions.com/*",
         "*://clickdistrict.com/*",
-        "*://clickedyclick.com/*",
         "*://clickequations.net/*",
         "*://click-find-save.com/*",
         "*://clickfrog.ru/*",

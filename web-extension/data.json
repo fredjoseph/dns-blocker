@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-06",
+    "version": "2026-12-07",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -165980,6 +165980,7 @@
         "*://yamidas.yamiboard.com/*",
         "*://yamigama.com/*",
         "*://1-1ads.com/*",
+        "*://a.gdfsnt.com/*",
         "*://agt.p.360.cn/*",
         "*://clickedyclick.com/*",
         "*://grammarbaby.com/*",

@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-10",
+    "version": "2026-12-11",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -173183,6 +173183,7 @@
         "*://a.gdfsnt.com/*",
         "*://agt.p.360.cn/*",
         "*://clickedyclick.com/*",
+        "*://fastertrain.com/*",
         "*://grammarbaby.com/*",
         "*://lighteatery.com/*",
         "*://otidapi.com/*",

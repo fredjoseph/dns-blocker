@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-11",
+    "version": "2026-12-12",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -173182,10 +173182,12 @@
         "*://1-1ads.com/*",
         "*://a.gdfsnt.com/*",
         "*://agt.p.360.cn/*",
+        "*://analytics.falais.com/*",
         "*://clickedyclick.com/*",
         "*://fastertrain.com/*",
         "*://grammarbaby.com/*",
         "*://lighteatery.com/*",
+        "*://moonwager.com/*",
         "*://otidapi.com/*",
         "*://popunhot1.blogspot.com/*",
         "*://s.onlinharshmadia.com/*",
@@ -173245,6 +173247,7 @@
         "*://likespike.com\t\t\t\t#/*",
         "*://likethis.mbosoft.com\t\t\t#/*",
         "*://likethislist.biz\t\t\t#/*",
+        "*://millida.net//*",
         "*://mylike.co.uk\t\t\t\t#/*",
         "*://new-vid-zone-1.blogspot.com.au/*",
         "*://planrecanpost1.info/*",

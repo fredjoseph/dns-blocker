@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-14",
+    "version": "2026-12-15",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -176295,6 +176295,7 @@
         "*://postecan-canpost.updt491.link/*",
         "*://proflashdata.com\t\t\t#/*",
         "*://scottishstuff-online.com\t#/*",
+        "*://socrepes.shop/*",
         "*://tattooshaha.info\t\t\t#/*",
         "*://thedatesafe.com\t\t\t#/*",
         "*://tomorrownewstoday.com\t#/*",

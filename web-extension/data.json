@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-15",
+    "version": "2026-12-18",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -176214,9 +176214,11 @@
         "*://yamigama.com/*",
         "*://1-1ads.com/*",
         "*://a.gdfsnt.com/*",
+        "*://adservingfactory.com/*",
         "*://agt.p.360.cn/*",
         "*://analytics.falais.com/*",
         "*://clickedyclick.com/*",
+        "*://events-temp.artlist.io/*",
         "*://fastertrain.com/*",
         "*://grammarbaby.com/*",
         "*://lighteatery.com/*",
@@ -176236,6 +176238,7 @@
         "*://trk.gamebassadors.network/*",
         "*://trk.verify-session.com/*",
         "*://trkr.aso1.net/*",
+        "*://tvscipixel.com/*",
         "*://unifybots.com/*",
         "*://vtrk.dv.tech/*",
         "*://media.fastclick.net\t#/*",

@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-19",
+    "version": "2026-12-23",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -177543,7 +177543,7 @@
         "*://likespike.com\t\t\t\t#/*",
         "*://likethis.mbosoft.com\t\t\t#/*",
         "*://likethislist.biz\t\t\t#/*",
-        "*://millida.net//*",
+        "*://millida.net/*",
         "*://mylike.co.uk\t\t\t\t#/*",
         "*://new-vid-zone-1.blogspot.com.au/*",
         "*://planrecanpost1.info/*",

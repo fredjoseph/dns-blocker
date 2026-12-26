@@ -1,5 +1,5 @@
 {
-    "version": "2026-12-23",
+    "version": "2026-12-26",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -177467,6 +177467,7 @@
         "*://adservingfactory.com/*",
         "*://agt.p.360.cn/*",
         "*://analytics.falais.com/*",
+        "*://bluenest.net/*",
         "*://clickedyclick.com/*",
         "*://events-temp.artlist.io/*",
         "*://fastertrain.com/*",
@@ -177479,6 +177480,7 @@
         "*://s.ocado.com/*",
         "*://s.onlinharshmadia.com/*",
         "*://session-replay.browser-intake-datadoghq.com/*",
+        "*://shredform.com/*",
         "*://smetrics.washingtonpost.com/*",
         "*://sstrk.printemps.com/*",
         "*://synctrack.io/*",
@@ -177494,6 +177496,7 @@
         "*://tvscipixel.com/*",
         "*://unifybots.com/*",
         "*://vtrk.dv.tech/*",
+        "*://wikiquotations.com/*",
         "*://media.fastclick.net\t#/*",
         "*://cdn.fastclick.net\t#/*",
         "*://activity.serving-sys.com\t#eyeblaster.com/*",

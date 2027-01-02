@@ -1,5 +1,5 @@
 {
-    "version": "2027-01-01",
+    "version": "2027-01-02",
     "domains": [
         "*://0.0.0.0/*",
         "*://ad-assets.futurecdn.net/*",
@@ -171291,6 +171291,7 @@
         "*://www2.giga-jp.com/*",
         "*://yamidas.yamiboard.com/*",
         "*://yamigama.com/*",
+        "*://discover-tech.io/*",
         "*://popunhot1.blogspot.com/*",
         "*://smetrics.washingtonpost.com/*",
         "*://t.co/*",
